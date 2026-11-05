@@ -1,4 +1,4 @@
-# Equivalent of:
+# equivalent of:
 # gcloud container clusters create ${CLUSTER_NAME} \
 #   --zone ${GCP_ZONE} \
 #   --network ${CLUSTER_NAME} \
@@ -15,8 +15,8 @@ resource "google_container_cluster" "primary" {
   network    = google_compute_network.vpc.id
   subnetwork = google_compute_subnetwork.subnet.id
 
-  # We manage the node pool separately below, so remove the default one.
-  remove_default_node_pool = true
+  #we manage the node pool separately below, so remove the default one
+  //remove_default_node_pool = true
   initial_node_count       = 1
 
   workload_identity_config {

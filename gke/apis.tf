@@ -1,4 +1,3 @@
-# Equivalent of `gcloud services enable ...`
 locals {
   required_apis = [
     "compute.googleapis.com",
